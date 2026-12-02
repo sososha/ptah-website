@@ -47,3 +47,7 @@ The initial site was copied from the reviewed `039bdm-public-site` site target:
 
 - Site target SHA: `03b5d10418f9112477b743c6d496e4d67e6dce91`
 - Internal evidence and release ZIP files were intentionally excluded.
+
+## Third-party attribution — Architecture Atlas
+
+The Atlas adapts Unit's `polarToCartesian`, `getUnitPinAngle`, `getUnitPinPosition` and related geometry constants. The original source is [Unit](https://github.com/samuelmtimbo/unit/tree/a6a63a87983b8b6530266bced884e92fbf1f51f9) under the [MIT License](https://github.com/samuelmtimbo/unit/blob/a6a63a87983b8b6530266bced884e92fbf1f51f9/LICENCE), Copyright 2021 UNIT IO, Inc. The complete original notice is retained in both `public/architecture.html` and `public/architecture-atlas.js`. The Unit runtime is not bundled. This attribution applies to the Unit-derived portions and does not establish a license for the entire Ptah project or website.

@@ -1,3 +1,25 @@
+/*
+Third-party attribution — Unit geometry utilities (adapted for Atlas)
+Upstream: https://github.com/samuelmtimbo/unit
+Source revision: a6a63a87983b8b6530266bced884e92fbf1f51f9
+Source paths:
+  src/client/util/geometry/index.ts
+  src/client/util/geometry/unit/getUnitPinAngle.ts
+  src/client/util/geometry/unit/getUnitPinPosition.ts
+  src/constant/OPENING.ts
+  src/constant/LINK_DISTANCE.ts
+The following MIT notice applies to the Unit-derived portions, not a blanket license grant for Ptah or the website.
+
+MIT License
+
+Copyright 2021 UNIT IO, Inc
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+*/
 
 'use strict';
 const {graphs:G,ports:PORTS}=JSON.parse(document.querySelector('#data').textContent),$=id=>document.getElementById(id),svg=$('canvas'),scene=$('scene'),NS='http://www.w3.org/2000/svg',motion=matchMedia('(prefers-reduced-motion: reduce)');
