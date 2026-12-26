@@ -136,6 +136,67 @@
       html { scroll-behavior: auto; }
       .flow-link::after { animation: none; height: 0; }
     }
+  /* Detailed product specifications — same site typography and palette */
+    #spec { padding-top: 35px; }
+    #spec .spec-head { display: flex; gap: 12px; justify-content: space-between; align-items: baseline; flex-wrap: wrap; margin-bottom: 15px; }
+    #spec .spec-head h2 { font-size: 23px; margin: 0; letter-spacing: -.03em; }
+    #spec .spec-asof { color: #667079; font: 12px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; }
+    #spec .spec-index { margin: 25px 0 37px; border-top: 1px solid #aebcc4; border-bottom: 1px solid #d8dcde; padding: 14px 0; }
+    #spec .spec-index ul { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px 20px; font-size: 13px; }
+    #spec .spec-index a { color: #29465e; }
+    #spec .spec-block { margin: 0 0 45px; scroll-margin-top: 24px; }
+    #spec .spec-block:last-child { margin-bottom: 0; }
+    #spec h3 { font-size: 19px; color: #23354a; margin: 0 0 8px; letter-spacing: -.02em; font-weight: 650; line-height: 1.55; }
+    #spec .spec-intro { color: #4e5a63; font-size: 14px; margin: 0 0 15px; }
+    #spec .decision-table, #spec .numbers-table { border-collapse: collapse; width: 100%; table-layout: fixed; font-size: 13px; line-height: 1.7; }
+    #spec .item-col { width: 28%; }
+    #spec table thead th { background: #e9eeef; color: #46545e; font-weight: 600; text-align: left; border-top: 1px solid #b6c2c7; border-bottom: 1px solid #c2cdd1; padding: 9px 11px; font-size: 12px; }
+    #spec table tbody th, #spec table td { text-align: left; vertical-align: top; padding: 14px 11px; border-bottom: 1px solid #d9dfe1; overflow-wrap: anywhere; }
+    #spec table tbody th { font-weight: 550; color: #35434e; }
+    #spec table tbody tr:nth-child(even) { background: #f4f6f5; }
+    #spec .decision-table td strong { display: block; color: #23354a; font-size: 14px; line-height: 1.55; font-weight: 650; margin-bottom: 4px; }
+    #spec .decision-table td span { display: block; color: #505c64; }
+    #spec .spec-back { font-size: 12px; margin: 10px 0 0; text-align: right; }
+    #spec .spec-back a { color: #61707c; }
+    #spec .history-list { margin: 0; padding: 0; list-style: none; border-top: 1px solid #b6c2c7; }
+    #spec .history-list li { display: grid; grid-template-columns: 142px minmax(0,1fr); gap: 15px; padding: 17px 0; border-bottom: 1px solid #d8dcde; }
+    #spec .history-list time { color: #567184; font-size: 12px; font-weight: 600; }
+    #spec h4 { font-size: 15px; line-height: 1.5; color: #23354a; margin: 0 0 4px; }
+    #spec .history-list p { font-size: 13px; color: #505c64; margin: 0; }
+    #spec .evidence-flow { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; text-align: center; padding: 20px 12px; gap: 12px; border: 1px solid #c4ced2; background: #fff; margin-bottom: 17px; }
+    #spec .evidence-flow div > span { display: block; color: #65727a; font-size: 12px; }
+    #spec .evidence-flow b { display: block; font: 600 clamp(21px,4vw,32px)/1.4 Georgia, serif; color: #26355f; font-variant-numeric: tabular-nums; }
+    #spec .evidence-flow small { font: 12px/1.4 sans-serif; }
+    #spec .evidence-arrow { color: #3e7186; font-size: 12px; font-weight: 650; }
+    #spec .evidence-arrow span { font-size: 22px; color: #3e7186; line-height: 1.1; }
+    #spec .numbers-table th:first-child { width: 42%; }
+    #spec .numbers-table td, #spec .numbers-table thead th:not(:first-child) { text-align: right; font-variant-numeric: tabular-nums; }
+    #spec .numbers-table td:last-child { font-weight: 650; color: #26355f; }
+    #spec .evidence-notes { padding: 14px 15px; background: #f0f4f4; border-left: 2px solid #94aab4; margin-top: 15px; font-size: 13px; }
+    #spec .evidence-notes p { margin: 0 0 7px; }
+    #spec .evidence-notes p:last-child { margin-bottom: 0; }
+    #spec .spec-final-note { margin-top: 15px; }
+    @media (max-width: 760px) {
+      #spec { padding-top: 27px; }
+      #spec .spec-index { margin-bottom: 30px; }
+      #spec .spec-block { margin-bottom: 34px; }
+      #spec .item-col { width: 30%; }
+    }
+    @media (max-width: 520px) {
+      #spec .spec-index ul { grid-template-columns: 1fr; gap: 8px; }
+      #spec .decision-table colgroup, #spec .decision-table thead { display: none; }
+      #spec .decision-table, #spec .decision-table tbody, #spec .decision-table tr, #spec .decision-table th, #spec .decision-table td { display: block; width: 100%; }
+      #spec .decision-table { border-top: 1px solid #b6c2c7; }
+      #spec .decision-table tbody tr { padding: 11px 9px 12px; border-bottom: 1px solid #d9dfe1; }
+      #spec .decision-table tbody th { font-size: 11px; letter-spacing: .02em; color: #61707c; padding: 0 0 4px; border: 0; font-weight: 650; }
+      #spec .decision-table tbody td { padding: 0; border: 0; }
+      #spec .history-list li { grid-template-columns: 1fr; gap: 3px; }
+      #spec .numbers-table { font-size: 12px; }
+      #spec .numbers-table td, #spec .numbers-table tbody th, #spec .numbers-table thead th { padding: 10px 5px; }
+      #spec .evidence-flow { gap: 6px; padding: 15px 6px; }
+      #spec .evidence-flow b { font-size: 23px; }
+    }
+    @media print { #spec .spec-back, #spec .spec-index { display: none; } #spec tr { break-inside: avoid; } }
   </style>
 </head>
 <body>
@@ -163,6 +224,7 @@
           <li><a href="#status">開発状況</a></li>
           <li><a href="#extend">拡張について</a></li>
           <li><a href="#documents">資料</a></li>
+          <li><a href="#spec">諸元表</a></li>
         </ul>
       </nav>
       <div class="content">
@@ -192,14 +254,14 @@
             </div>
             <p class="pipeline-details">設計 → Build → Test → 確認</p>
           </div>
-          <p class="tiny">この図は目標とする処理の概念図です。AI操作、数量・見積、総合的な検証は一般提供されていません。</p>
+          <p class="tiny">この図は目標とする処理の概念図です。AI操作、見積、総合的な検証は一般提供されていません。数量導出の一部は内部検証中です。</p>
         </section>
         <section id="status">
           <h2>開発状況</h2>
           <p>現在、木造住宅の実例を使い、建築モデル、部材と納まりのルール、2D・3Dの表現、図面の生成を実装・検証しています。</p>
           <ul class="status-lines">
             <li><span>内部検証</span>建築モデル、Rule、図面表現など</li>
-            <li><span>開発目標</span>数量・見積、各種検証、AIからの操作</li>
+            <li><span>開発目標</span>積算・見積、各種検証、AIからの操作</li>
             <li><span>未公開</span>一般向けアプリ、公開API、MCP、プラグイン</li>
           </ul>
           <p class="sub">一般向けのダウンロードはまだありません。開発中のため、実務利用への適合性や安全性は保証していません。</p>
@@ -216,6 +278,233 @@
             <li><a href="llms.txt">AI向け公開情報</a></li>
             <li><a href="llms-full.txt">公開情報の統合テキスト</a></li>
           </ul>
+        </section>
+        <section id="spec">
+          <div class="spec-head">
+            <h2>諸元表</h2><span class="spec-asof">2026年12月26日現在</span>
+          </div>
+          <p>CAD・BIMとしてPtahが選んできた設計思想、モデル構造、計算方式、技術基盤を記載します。現在の機能一覧だけではなく、これまで何を採用し、何を退役させ、何を未決定としてきたかを整理します。</p>
+          <p class="sub">設計方針と実装の完成度は別です。個々の機能の実証範囲は末尾の「現在の実装・検証状況」をご覧ください。</p>
+          <nav class="spec-index" aria-label="諸元表の目次"><ul><li><a href="#spec-identity">基本諸元・製品の位置づけ</a></li><li><a href="#spec-authority">データ構造・編集・履歴</a></li><li><a href="#spec-spatial">空間・境界・建築的関係</a></li><li><a href="#spec-geometry">座標・幾何演算・物理モデル</a></li><li><a href="#spec-parametric">パラメトリック設計・変更伝播</a></li><li><a href="#spec-rules">仕様・構法・建築DSL</a></li><li><a href="#spec-construction">木造建築・構法の解像度</a></li><li><a href="#spec-drawing">3D・図面・製図・出版</a></li><li><a href="#spec-analysis">数量・積算・外部評価</a></li><li><a href="#spec-ai">人間・AI・外部連携</a></li><li><a href="#spec-tech">実装基盤・描画技術</a></li><li><a href="#spec-retire">選択しなかった方式・退役した方式</a></li><li><a href="#spec-open">未決定の技術・提供条件</a></li><li><a href="#spec-history">設計判断の変遷</a></li><li><a href="#spec-evidence">実モデルでの変更実証</a></li><li><a href="#spec-progress">現在の実装・検証状況</a></li></ul></nav>
+          <div class="spec-block" id="spec-identity">
+      <h3>基本諸元・製品の位置づけ</h3><p class="spec-intro">Ptahは図面・幾何・建築知識を別々のデータに散在させるのではなく、設計意図と構法から建築を具体化する開発環境です。</p>
+      <table class="decision-table" aria-label="基本諸元・製品の位置づけ">
+      <colgroup><col class="item-col"><col></colgroup>
+      <thead><tr><th scope="col">項目</th><th scope="col">採用方式・選択理由</th></tr></thead>
+      <tbody><tr><th scope="row">正式名称</th><td><strong>Ptah（ピタ）</strong><span>建築をビルドする。</span></td></tr>
+<tr><th scope="row">製品分類</th><td><strong>Semantic CAD / Building Development Environment</strong><span>建築の意味・関係・構法・設計判断を計算可能な情報として扱うCAD。</span></td></tr>
+<tr><th scope="row">初期対象</th><td><strong>日本の木造住宅</strong><span>在来軸組や実例を起点とする。既成住宅パターンだけを生成するシステムではなく、個別の設計・独自構法を扱う方向。</span></td></tr>
+<tr><th scope="row">設計方式</th><td><strong>直接著述とRuleによる生成の併用</strong><span>設計者が柱や梁を一つずつ決める操作と、仕様・構法から部材を展開する操作を同じモデル内で共存させる。</span></td></tr>
+<tr><th scope="row">モデルの中心</th><td><strong>意味・関係・設計意図</strong><span>単なる線分・面・3D形状への属性付与だけでなく、建築の意味から物理的な形状を具体化する。</span></td></tr>
+<tr><th scope="row">図面の位置づけ</th><td><strong>建築モデルと連動する製図</strong><span>図面文化を否定せず、図面を通した建築の編集と図面の品質向上を目指す。</span></td></tr>
+<tr><th scope="row">初期実証建築</th><td><strong>増沢邸（1952年）と別条件の住宅</strong><span>実在建築の未知・独自構法・納まりに向き合い、別住宅でも同じ操作が成立するか確認する。</span></td></tr>
+<tr><th scope="row">実行形態</th><td><strong>ネイティブデスクトップ</strong><span>GUIから独立した建築コア。正式な対応OSやWeb版は未確定。</span></td></tr>
+<tr><th scope="row">公開形態</th><td><strong>開発中・本体ソース非公開</strong><span>一般向け正式配布は未開始。現時点でOSSではない。</span></td></tr></tbody></table><p class="spec-back"><a href="#spec">諸元の目次へ戻る</a></p></div><div class="spec-block" id="spec-authority">
+      <h3>データ構造・編集・履歴</h3><p class="spec-intro">建築を決める情報と、計算・描画の結果を明確に分けることが設計の出発点です。</p>
+      <table class="decision-table" aria-label="データ構造・編集・履歴">
+      <colgroup><col class="item-col"><col></colgroup>
+      <thead><tr><th scope="col">項目</th><th scope="col">採用方式・選択理由</th></tr></thead>
+      <tbody><tr><th scope="row">設計正本</th><td><strong>ProjectAuthority / SemanticKernel</strong><span>建築的な事実や採用判断を所有し、明示的な変更・検証を経て記録する。</span></td></tr>
+<tr><th scope="row">建築評価</th><td><strong>BuildingEvaluation</strong><span>設計・仕様・Ruleを評価して得た共有結果。永続的な設計意図と再計算可能な結果を区別する。</span></td></tr>
+<tr><th scope="row">変更経路</th><td><strong>意味論的なコマンド・トランザクション</strong><span>UIや外部アダプターが正本を直接書き換えることを禁止。設計上の不変条件をコアで検証する。</span></td></tr>
+<tr><th scope="row">識別子</th><td><strong>128bitの不透明な永続識別子</strong><span>現行実装ではUUID。座標、名前、配列位置、UI・GPUの識別子とは分離し、再起動や再描画で同一性を保持する。</span></td></tr>
+<tr><th scope="row">参照の継続</th><td><strong>意味論的IDによる厳密な束縛</strong><span>位置が近い、名前が同じ、最初に見つかったなどの理由で別の部材に付け替えない。</span></td></tr>
+<tr><th scope="row">ID再利用</th><td><strong>異なる建築要素への再利用禁止</strong><span>Undoで同一の要素を復元することと、別の要素へのID再発行を区別する。</span></td></tr>
+<tr><th scope="row">編集履歴</th><td><strong>Semantic History</strong><span>意味を持つ変更前後を記録し、単一のプロジェクト改訂権威で管理する。表示上の履歴とは異なる。</span></td></tr>
+<tr><th scope="row">Undo / Redo</th><td><strong>代償リビジョン</strong><span>記録された前後状態・IDを利用する。過去のコマンドの無条件再実行や、単純な履歴ポインター移動とは異なる。</span></td></tr>
+<tr><th scope="row">ドラッグ操作</th><td><strong>一時プレビューと確定の分離</strong><span>原則として1ジェスチャー＝1確定。ドラッグ途中の見た目を正本・履歴に混入させない。</span></td></tr>
+<tr><th scope="row">未確定情報</th><td><strong>Unknown / 候補 / 曖昧 / 競合</strong><span>未確定を表現可能な状態として保持。勝手な数字・標準部材で埋めない。</span></td></tr>
+<tr><th scope="row">変更の受入</th><td><strong>成立可能・成立保留・拒否</strong><span>意図を記録しても建築評価がBlockedとなり得る。無効な参照や構造違反は拒絶する。</span></td></tr>
+<tr><th scope="row">評価結果の鮮度</th><td><strong>Staleの明示</strong><span>元の仕様やRuleが変わったとき、古い結果を現在の正しい結果として扱わない。</span></td></tr>
+<tr><th scope="row">来歴・根拠</th><td><strong>Trace / Why?</strong><span>生成結果が参照した設計情報、Rule改訂、判断や未成立理由を追跡する。変更履歴とは区別する。</span></td></tr>
+<tr><th scope="row">保存形式</th><td><strong>現行JSONベース・開発版</strong><span>現在の意味論的再現性とデータ保護を重視。公開形式の最終仕様、正式な移行保証は未決定。</span></td></tr></tbody></table><p class="spec-back"><a href="#spec">諸元の目次へ戻る</a></p></div><div class="spec-block" id="spec-spatial">
+      <h3>空間・境界・建築的関係</h3><p class="spec-intro">間取りの輪郭と物理的な壁は別のものです。空間、境界、部材を異なる意味として持ち、必要な関係を明示します。</p>
+      <table class="decision-table" aria-label="空間・境界・建築的関係">
+      <colgroup><col class="item-col"><col></colgroup>
+      <thead><tr><th scope="col">項目</th><th scope="col">採用方式・選択理由</th></tr></thead>
+      <tbody><tr><th scope="row">空間（Space）</th><td><strong>室名・用途・範囲を持つ意味要素</strong><span>線分だけの集合ではなく、個々の空間として設計・識別する。</span></td></tr>
+<tr><th scope="row">領域（Zone）</th><td><strong>独立した設計・検討領域</strong><span>空間の所属先や切断権限とは限らない。範囲が未確定でも保持できる。</span></td></tr>
+<tr><th scope="row">空間の重なり</th><td><strong>明示的な局所優先関係（SpatialClaim）</strong><span>全体の表示順・登録順・ID順で勝敗を決めず、空間間の関係を著述する。</span></td></tr>
+<tr><th scope="row">設計目標</th><td><strong>目標面積等と強制制約を分離</strong><span>希望する面積を満たさないことと、意味論的に無効な設計を区別する。</span></td></tr>
+<tr><th scope="row">空間境界</th><td><strong>著述形状・実効境界・物理構成の分離</strong><span>室の輪郭が無条件に壁になるわけではない。元の辺、左右の空間、由来を保つ方向。</span></td></tr>
+<tr><th scope="row">壁・開口</th><td><strong>物理的壁と開口意図を区別</strong><span>壁の物理的な成立と、何をどこに開けたいかの設計を区別する。</span></td></tr>
+<tr><th scope="row">吹抜</th><td><strong>独立した空間意図</strong><span>吹抜の範囲が不明なら床・梁の物理欠損を勝手に決定しない。</span></td></tr>
+<tr><th scope="row">床</th><td><strong>床成立要求と物理床組の分離</strong><span>床の必要範囲と、根太・梁・板等でどう成立させるかを別に扱う。</span></td></tr>
+<tr><th scope="row">複数棟</th><td><strong>共通の世界座標・明示所属</strong><span>表示上の棟名や近接関係から別棟への所属を推測しない。全機能の複数棟対応は検証途上。</span></td></tr>
+<tr><th scope="row">階・標高</th><td><strong>編成上の階と物理高さの分離</strong><span>階番号から柱長・床高・上下階の接続を推測しない。</span></td></tr>
+<tr><th scope="row">屋根</th><td><strong>独立した屋根範囲・軒基準・屋根仕様</strong><span>室の外周から暗黙に屋根を決定する旧方式を新規設計経路では退役させた。</span></td></tr></tbody></table><p class="spec-back"><a href="#spec">諸元の目次へ戻る</a></p></div><div class="spec-block" id="spec-geometry">
+      <h3>座標・幾何演算・物理モデル</h3><p class="spec-intro">建築の実寸を保持し、表示と製図の都合で建築自体を変形させない方針です。</p>
+      <table class="decision-table" aria-label="座標・幾何演算・物理モデル">
+      <colgroup><col class="item-col"><col></colgroup>
+      <thead><tr><th scope="col">項目</th><th scope="col">採用方式・選択理由</th></tr></thead>
+      <tbody><tr><th scope="row">座標系</th><td><strong>右手系（X＝東、Y＝北、Z＝上）</strong><span>世界座標を建築の共通基準とする。</span></td></tr>
+<tr><th scope="row">モデル単位</th><td><strong>mm</strong><span>1単位＝1mm。紙面・画面・GPU座標とは明示的に変換する。</span></td></tr>
+<tr><th scope="row">基本数値型</th><td><strong>f64</strong><span>世界座標を64bit浮動小数点で扱う。許容誤差・同一性の契約は用途別に検証する。</span></td></tr>
+<tr><th scope="row">通り芯・グリッド</th><td><strong>意味を持つDatum Axisと入力補助</strong><span>910mmなどのモジュールは設計条件の一例。全住宅を固定グリッドに強制しない。</span></td></tr>
+<tr><th scope="row">標高</th><td><strong>Levelと明示的な参照</strong><span>GL・FL等の建築的な役割を識別し、ラベル文字列だけで推測しない。</span></td></tr>
+<tr><th scope="row">幾何計算</th><td><strong>Rustの用途別演算</strong><span>点・線・領域・区間・配置・平面切断・部材素材生成等。部位固有の構法判断とは分離。</span></td></tr>
+<tr><th scope="row">数値精度</th><td><strong>領域ごとの必要な契約</strong><span>コアには多倍長整数・有理数ライブラリも依存として存在。全演算が任意精度であるとはしない。</span></td></tr>
+<tr><th scope="row">物理モデル</th><td><strong>設計意図と実寸形状の分離</strong><span>芯線、断面、支持、接合、仕口などから部材の評価済み実体を導出する。</span></td></tr>
+<tr><th scope="row">加工モデル</th><td><strong>Raw Stock → Machining Operation → Evaluated Solid</strong><span>加工前材料、加工指示、加工後実体を区別する。木造部材の限定的な切断・欠き取りから進めている。</span></td></tr>
+<tr><th scope="row">表示用形状</th><td><strong>生成・評価の消費者</strong><span>画面用メッシュやベクター描画データを設計正本としない。</span></td></tr>
+<tr><th scope="row">幾何カーネル</th><td><strong>木造構法に必要な専用演算を優先</strong><span>汎用B-rep、CSG、NURBS、外部カーネルの最終採否はここでは確定しない。</span></td></tr></tbody></table><p class="spec-back"><a href="#spec">諸元の目次へ戻る</a></p></div><div class="spec-block" id="spec-parametric">
+      <h3>パラメトリック設計・変更伝播</h3><p class="spec-intro">すべてを自動生成・自動変更するのではなく、何が何を参照しているのかを設計意図として扱います。</p>
+      <table class="decision-table" aria-label="パラメトリック設計・変更伝播">
+      <colgroup><col class="item-col"><col></colgroup>
+      <thead><tr><th scope="col">項目</th><th scope="col">採用方式・選択理由</th></tr></thead>
+      <tbody><tr><th scope="row">直接著述</th><td><strong>柱・梁・開口等の個別配置</strong><span>人間が直接決めた情報をRuleが勝手に置き換えない。</span></td></tr>
+<tr><th scope="row">規則性の利用</th><td><strong>提案と明示的な採用</strong><span>規則的に見える配置を機械が検出しても、設計者の判断を経て採用する。</span></td></tr>
+<tr><th scope="row">永続参照</th><td><strong>基準要素との関係で追従</strong><span>通り芯交点の柱、柱間の梁など、参照が成立した部分は元の変更に追従する。</span></td></tr>
+<tr><th scope="row">転記</th><td><strong>取得した形状・値と元情報の区別</strong><span>床や屋根の範囲を取得した場合、固定した設計条件を自動で変えず、元の変更と差を確認して明示更新できる方向。</span></td></tr>
+<tr><th scope="row">変更範囲</th><td><strong>影響確認・選択再取得</strong><span>すべての要素を無条件に動かすのではなく、設計者が更新対象を選べる。</span></td></tr>
+<tr><th scope="row">依存の鮮度</th><td><strong>改訂・根拠・依存関係</strong><span>入力やRuleの変更を検出し、古い評価結果を混入させない。</span></td></tr>
+<tr><th scope="row">差分Build</th><td><strong>依存に応じた再評価・再利用</strong><span>全体Buildを正しさの基準にも使いながら局所更新を目指す。全依存範囲での性能は未保証。</span></td></tr>
+<tr><th scope="row">幾何制約</th><td><strong>意図・関係・Ruleを中心とした評価</strong><span>あらゆる設計判断を万能ソルバーに委ねる方式ではない。</span></td></tr>
+<tr><th scope="row">プレビュー</th><td><strong>高速な操作と精密出力の分離</strong><span>操作中の軽量な表示と最終成果物に必要な精度を区別する。</span></td></tr></tbody></table><p class="spec-back"><a href="#spec">諸元の目次へ戻る</a></p></div><div class="spec-block" id="spec-rules">
+      <h3>仕様・構法・建築DSL</h3><p class="spec-intro">工法の知識を部材ごとの固定実装に閉じ込めず、意味を持つ入力と再利用可能な計算を組み合わせます。</p>
+      <table class="decision-table" aria-label="仕様・構法・建築DSL">
+      <colgroup><col class="item-col"><col></colgroup>
+      <thead><tr><th scope="col">項目</th><th scope="col">採用方式・選択理由</th></tr></thead>
+      <tbody><tr><th scope="row">Specification</th><td><strong>型付きの標準・個別仕様</strong><span>材種、断面、厚み、ピッチ等。汎用の無意味なパラメータ集合にしない。</span></td></tr>
+<tr><th scope="row">仕様継承</th><td><strong>継承・Unknown・明示指定</strong><span>標準仕様の採用と、個別条件を意図して変更することを共存させる。</span></td></tr>
+<tr><th scope="row">Method</th><td><strong>構法定義</strong><span>床組や屋根、納まりなど、どの方法を採用するかを定義する。</span></td></tr>
+<tr><th scope="row">Rule</th><td><strong>個別の生成・判定規則</strong><span>Methodを構成する規則。建築の判断や計算の根拠を記述する。</span></td></tr>
+<tr><th scope="row">Operator</th><td><strong>共通の計算処理</strong><span>等間隔配置、区間控除、矩形差分、方向決定、素材生成などの基本演算を再利用する。</span></td></tr>
+<tr><th scope="row">Assignment</th><td><strong>明示的な構法適用</strong><span>建築対象と選択したMethodを結びつける。位置や表示名称だけで暗黙適用しない。</span></td></tr>
+<tr><th scope="row">Rule Studio</th><td><strong>視覚的なRuleの編集・確認</strong><span>ノードグラフを使うが、画面上のノード位置やピン番号は意味論的な正本ではない。</span></td></tr>
+<tr><th scope="row">Rule IR</th><td><strong>型付きの定義・配線・入力</strong><span>再利用可能な定義と、個々の評価結果・実行根拠を別のデータとして扱う。</span></td></tr>
+<tr><th scope="row">GraphExecutor</th><td><strong>データフロー評価</strong><span>明示入力・配線・Policyに従い評価する。描画順やUI状態に建築の意味を依存させない。</span></td></tr>
+<tr><th scope="row">決定性</th><td><strong>記録済みの入力・Rule改訂に基づく実行</strong><span>同じ条件で同じ意味の結果を指向する。外部の不確実な結果は採用判断と区別する。</span></td></tr>
+<tr><th scope="row">Rule改訂</th><td><strong>識別子・改訂・内容の厳密参照</strong><span>定義や適用対象を追跡する。プロジェクト内での個別構法の派生・変更も検証している。</span></td></tr>
+<tr><th scope="row">Rule First</th><td><strong>構法知識と純粋幾何の分離</strong><span>根太・間柱・垂木専用の巨大処理を多数用意するのではなく、必要な基本演算を組み合わせる。</span></td></tr>
+<tr><th scope="row">拡張</th><td><strong>利用者・事務所・職人の知識の著述を目指す</strong><span>一般向けRule配布や外部プラグイン市場は未提供。</span></td></tr></tbody></table><p class="spec-back"><a href="#spec">諸元の目次へ戻る</a></p></div><div class="spec-block" id="spec-construction">
+      <h3>木造建築・構法の解像度</h3><p class="spec-intro">外観だけではなく、実際の施工・断面・支持・接合に必要な意味を持つモデルを目指します。</p>
+      <table class="decision-table" aria-label="木造建築・構法の解像度">
+      <colgroup><col class="item-col"><col></colgroup>
+      <thead><tr><th scope="col">項目</th><th scope="col">採用方式・選択理由</th></tr></thead>
+      <tbody><tr><th scope="row">基礎・土台・支持</th><td><strong>材料と支持位置を分離</strong><span>部材が接して見えることだけを根拠に支持を成立させない。基礎等は未確定条件を含めて開発中。</span></td></tr>
+<tr><th scope="row">床組</th><td><strong>床要求・床構法・部材の分離</strong><span>直接張り床や根太床組など、床の範囲と採用した構法から具体化する。</span></td></tr>
+<tr><th scope="row">軸組</th><td><strong>柱・梁・桁の意味と参照</strong><span>柱脚・柱頭・梁端、断面、支持を明示して評価する。</span></td></tr>
+<tr><th scope="row">継手・仕口</th><td><strong>接合意図・適用工法・物理加工の分離</strong><span>隅角の勝ち負け、梁交差の上下役割を順序や近傍で決めない。</span></td></tr>
+<tr><th scope="row">加工未確定</th><td><strong>暫定素材と確定実体の区別</strong><span>編集画面で根拠ある加工前素材を診断付き表示できても、正式な加工後数量や遮蔽・断面には混入させない。</span></td></tr>
+<tr><th scope="row">壁・下地・仕上</th><td><strong>構成層の区別</strong><span>間柱、胴縁、仕上材等の構成・開口控除をRuleで扱う方向。外壁候補には非正準の検討段階を含む。</span></td></tr>
+<tr><th scope="row">開口・建具</th><td><strong>設計切欠き・下地内法・枠・戸体・有効寸法</strong><span>製作寸法や施工クリアランスを分け、不成立時に勝手に設計切欠きを拡大しない。</span></td></tr>
+<tr><th scope="row">天井</th><td><strong>高さ・下地・支持・仕上の分離</strong><span>野縁・野縁受・吊り木などを検討。現行の天井候補には永続的な設計正本に未昇格の範囲がある。</span></td></tr>
+<tr><th scope="row">屋根</th><td><strong>屋根意図・勾配・軒基準・垂木・上部層</strong><span>切断・軒・棟・野地板・仕上層を具体化。未入力の層は生成しない。</span></td></tr>
+<tr><th scope="row">メーカー製品</th><td><strong>パラメトリック製品定義と建築への取付条件</strong><span>Joinery Studio / Sash Catalogを検討・開発。製品評価と建築評価は分離し厳密参照で接続する方向。一般カタログは未提供。</span></td></tr></tbody></table><p class="spec-back"><a href="#spec">諸元の目次へ戻る</a></p></div><div class="spec-block" id="spec-drawing">
+      <h3>3D・図面・製図・出版</h3><p class="spec-intro">一つの建築を異なる目的で表します。図面は単なる3Dのスクリーンショットではありません。</p>
+      <table class="decision-table" aria-label="3D・図面・製図・出版">
+      <colgroup><col class="item-col"><col></colgroup>
+      <thead><tr><th scope="col">項目</th><th scope="col">採用方式・選択理由</th></tr></thead>
+      <tbody><tr><th scope="row">共通Model</th><td><strong>同一の評価済み建築事実を消費</strong><span>3D・平面・立面・断面・数量で独自に建築の寸法や配置を決めない。</span></td></tr>
+<tr><th scope="row">3Dビュー</th><td><strong>建築モデルの視覚表現</strong><span>カメラ・表示フィルターは設計正本と分離。</span></td></tr>
+<tr><th scope="row">平面図</th><td><strong>実切断・見下げ・上方表現・記号</strong><span>初期切断高さは対象階FL＋1200mm。図面ごとに変更可能な製品方針。</span></td></tr>
+<tr><th scope="row">立面図</th><td><strong>建物全体の正投影・可視判定</strong><span>階単位の見た目ではなく建物全体を評価対象とする。</span></td></tr>
+<tr><th scope="row">断面図</th><td><strong>実体の切断と奥の見えがかり</strong><span>未切断部材を切断扱いしない。加工未確定部材の扱いも区別。</span></td></tr>
+<tr><th scope="row">伏図・展開図</th><td><strong>用途固有の表示・投影</strong><span>土台伏、床伏等と室内側からの展開図。具体的な図面種別ごとに検証する。</span></td></tr>
+<tr><th scope="row">Drawing Rule</th><td><strong>製図表現の規則</strong><span>実形状・簡略・記号、線種や線幅、注記、省略を選ぶ。建築実体を改変しない。</span></td></tr>
+<tr><th scope="row">縮尺</th><td><strong>縮尺依存の図面表現</strong><span>1:50と1:100を単なるズームの違いとして扱わず、記号・情報量を調整できる設計。</span></td></tr>
+<tr><th scope="row">単位</th><td><strong>モデルmm / 紙面mm</strong><span>建築の実寸と紙面の線幅・文字高を区別する。</span></td></tr>
+<tr><th scope="row">寸法</th><td><strong>通り芯・仕上面・構造芯・内法等の意味参照</strong><span>寸法表示の数値を独立した建築正本として複製しない。</span></td></tr>
+<tr><th scope="row">注釈・寸法の配置</th><td><strong>手動の紙面調整を許可する方針</strong><span>元参照、Rule、実寸を維持し、建築を変えずに図面を整える。</span></td></tr>
+<tr><th scope="row">製図プロファイル</th><td><strong>Ptah Standard</strong><span>JIS等の包括準拠を無条件に宣言せず、規格適用は版・条項・用途・検証を明示する。</span></td></tr>
+<tr><th scope="row">Drawing View / Sheet</th><td><strong>図面の内容と紙面配置を分離</strong><span>一枚への複数ビュー配置・同じビューの異縮尺再利用を採用方針とする。</span></td></tr>
+<tr><th scope="row">図面出所</th><td><strong>表示・非表示の理由と参照</strong><span>遮蔽、縮尺、Rule省略、未知条件などを区別し、意味のある図面要素からWhy?を追う方向。</span></td></tr>
+<tr><th scope="row">発行</th><td><strong>Draft・正式発行可能・正式発行済みを区別</strong><span>既知部分だけのDraftは許容。用途上重大な未解決事項があれば正式発行を止める方針。</span></td></tr>
+<tr><th scope="row">発行済み図面</th><td><strong>後続の設計変更で暗黙に書き換えない</strong><span>編集中の図面の更新と、発行時点の成果物の保持を区別する。全発行管理機能が完成したという意味ではない。</span></td></tr>
+<tr><th scope="row">PDF</th><td><strong>ベクター出版・画面倍率非依存</strong><span>画面キャプチャ型PDFへ暗黙フォールバックしない。紙面情報を画面とPDFが別々に消費する。</span></td></tr></tbody></table><p class="spec-back"><a href="#spec">諸元の目次へ戻る</a></p></div><div class="spec-block" id="spec-analysis">
+      <h3>数量・積算・外部評価</h3><p class="spec-intro">建築を具体化した結果を設計判断へ戻す仕組みを目指します。外部計算の結果自体が建築の設計を決めるわけではありません。</p>
+      <table class="decision-table" aria-label="数量・積算・外部評価">
+      <colgroup><col class="item-col"><col></colgroup>
+      <thead><tr><th scope="col">項目</th><th scope="col">採用方式・選択理由</th></tr></thead>
+      <tbody><tr><th scope="row">設計数量</th><td><strong>面積・長さ・体積・本数など</strong><span>同じ建築評価の意味と物理情報から導出する。一部は内部検証済み。</span></td></tr>
+<tr><th scope="row">調達数量</th><td><strong>設計数量と独立</strong><span>規格品、加工前素材、切断ロス、余裕、発注単位等を設計実寸とは区別する方針。</span></td></tr>
+<tr><th scope="row">独自積算Rule</th><td><strong>設計者・職人・業者ごとの拾い方</strong><span>控除方法、見積項目へのまとめ、計算単位の違いを扱う設計。一般向け積算環境は未提供。</span></td></tr>
+<tr><th scope="row">見積</th><td><strong>数量・単価・業者の判断</strong><span>設計変更と見積増減を相互に確認できる方向。総合的な見積機能は構想・開発対象。</span></td></tr>
+<tr><th scope="row">干渉・支持</th><td><strong>共有実体や明示関係に基づく診断</strong><span>支持不一致や開口・部材の矛盾を理由付きで扱う。検証された範囲に限定。</span></td></tr>
+<tr><th scope="row">構造計算</th><td><strong>建築モデルと解析条件に基づく外部評価</strong><span>実務上の安全認定や汎用計算機の提供は未完。</span></td></tr>
+<tr><th scope="row">法規チェック</th><td><strong>対象・適用条件・根拠を明示した評価</strong><span>適合の自動保証はしない。具体的な実装と検証は今後の対象。</span></td></tr>
+<tr><th scope="row">省エネルギー</th><td><strong>空間・外皮・開口・断熱等の利用を構想</strong><span>計算方式と提供範囲は今後検討。</span></td></tr>
+<tr><th scope="row">フィードバック</th><td><strong>評価結果 → 提案 → 人間の採否 → 設計更新</strong><span>構造・法規・見積からの提案を設計正本に無断反映しない。</span></td></tr></tbody></table><p class="spec-back"><a href="#spec">諸元の目次へ戻る</a></p></div><div class="spec-block" id="spec-ai">
+      <h3>人間・AI・外部連携</h3><p class="spec-intro">画面からも将来のAIからも、同じ建築モデルとRule・変更権限を扱う方向です。</p>
+      <table class="decision-table" aria-label="人間・AI・外部連携">
+      <colgroup><col class="item-col"><col></colgroup>
+      <thead><tr><th scope="col">項目</th><th scope="col">採用方式・選択理由</th></tr></thead>
+      <tbody><tr><th scope="row">ヘッドレスコア</th><td><strong>GUI・GPU・ディスプレイ・ネットワークから独立</strong><span>描画なしで建築処理・テストを行える責任境界。</span></td></tr>
+<tr><th scope="row">AIの操作</th><td><strong>人間と同じ意味論的な変更経路</strong><span>AI専用モデルや権限の抜け道を作らない。操作経路の一般提供は未開始。</span></td></tr>
+<tr><th scope="row">AIによる生成・提案</th><td><strong>実行結果・人間の判断を区別</strong><span>Ruleや設計案を検証し、採用時に明示的な変更を行う。</span></td></tr>
+<tr><th scope="row">CLI / HTTP API / MCP</th><td><strong>外部アダプターとして検討</strong><span>旧039にはHTTPの実験実績がある。現行の公開API・MCPの提供を意味しない。</span></td></tr>
+<tr><th scope="row">WASM・プラグイン</th><td><strong>将来の拡張構想</strong><span>実行契約、権限、信頼境界、一般配布方式は未決定。</span></td></tr></tbody></table><p class="spec-back"><a href="#spec">諸元の目次へ戻る</a></p></div><div class="spec-block" id="spec-tech">
+      <h3>実装基盤・描画技術</h3><p class="spec-intro">CADの意味論的なモデルをGUIやレンダラーに従属させず、高速な操作と正確な出力を両立するための技術選択です。</p>
+      <table class="decision-table" aria-label="実装基盤・描画技術">
+      <colgroup><col class="item-col"><col></colgroup>
+      <thead><tr><th scope="col">項目</th><th scope="col">採用方式・選択理由</th></tr></thead>
+      <tbody><tr><th scope="row">コア言語</th><td><strong>Rust（Edition 2021）</strong><span>ネイティブ製品コアの正式選択。外部アダプターの言語まで一律に限定するものではない。</span></td></tr>
+<tr><th scope="row">物理構成</th><td><strong>bdm_core / bdm_app</strong><span>ヘッドレスコアへの一方向依存。不要なcrate分割や汎用基盤を先行構築しない。</span></td></tr>
+<tr><th scope="row">ウィンドウ・入力</th><td><strong>winit</strong><span>OSウィンドウとイベントループの役割。</span></td></tr>
+<tr><th scope="row">アプリUI</th><td><strong>egui</strong><span>パネル・メニュー・インスペクター・ダイアログ等。CADの正本は所有しない。</span></td></tr>
+<tr><th scope="row">2D CAD描画</th><td><strong>Vello</strong><span>GPUベクター描画。パン・ズームや選択の表現は建築の意味とは独立。</span></td></tr>
+<tr><th scope="row">3D描画</th><td><strong>カスタムwgpuレンダラー</strong><span>評価された物理形状を表示。モデルとGPU上の描画データを分離。</span></td></tr>
+<tr><th scope="row">GPU基盤</th><td><strong>wgpu</strong><span>現行構成ではMetal・Vulkan・DX12等。OpenGL/glowを混入させない。OSサポート保証とは別。</span></td></tr>
+<tr><th scope="row">ノードグラフUI</th><td><strong>egui-snarl</strong><span>Rule Studioの編集・表示。Rule IRの代替ストレージではない。</span></td></tr>
+<tr><th scope="row">フォント</th><td><strong>skrifa</strong><span>ベクター文字描画のフォント処理。</span></td></tr>
+<tr><th scope="row">PDFバックエンド</th><td><strong>printpdf</strong><span>交換可能な初期候補として採用。紙面データからベクター出力し、日本語フォント埋め込み等を検証。</span></td></tr>
+<tr><th scope="row">保存・識別</th><td><strong>serde / serde_json / UUID</strong><span>現行の開発版実装。最終公開形式は別途決定。</span></td></tr>
+<tr><th scope="row">アクセシビリティ</th><td><strong>AccessKit</strong><span>デスクトップ操作へのアクセシビリティ接続を導入。</span></td></tr>
+<tr><th scope="row">macOS開発配布</th><td><strong>Sparkle</strong><span>開発評価版の署名付きアップデート経路を実証。一般正式配布・Apple公証完了を意味しない。</span></td></tr></tbody></table><p class="spec-back"><a href="#spec">諸元の目次へ戻る</a></p></div><div class="spec-block" id="spec-retire">
+      <h3>選択しなかった方式・退役した方式</h3><p class="spec-intro">現在の方針は、旧実装で得た実績と失敗から形成されました。以下は確認できた具体的な不採用・退役・禁止事項です。</p>
+      <table class="decision-table" aria-label="選択しなかった方式・退役した方式">
+      <colgroup><col class="item-col"><col></colgroup>
+      <thead><tr><th scope="col">項目</th><th scope="col">採用方式・選択理由</th></tr></thead>
+      <tbody><tr><th scope="row">旧039の全面移植</th><td><strong>退役・第二世代へ移行</strong><span>検証済みの知識や失敗記録を継承し、旧実装そのものを新しい正本にしない。</span></td></tr>
+<tr><th scope="row">汎用ECSによる建築正本</th><td><strong>不採用</strong><span>明示的な意味モデルとKernelの検証を優先。局所的な描画キャッシュでの将来利用まで禁止するものではない。</span></td></tr>
+<tr><th scope="row">旧SceneWorld</th><td><strong>正本として退役</strong><span>表示コンポーネントと意味の状態を混同しない。旧実装で同期問題が生じた。</span></td></tr>
+<tr><th scope="row">egui PainterのCAD用途</th><td><strong>退役</strong><span>GUIシェルと正式CAD描画の責任分離。UI用途まで一律に禁止するわけではない。</span></td></tr>
+<tr><th scope="row">OpenGL / glow</th><td><strong>不採用</strong><span>wgpuベースのGPU構成に統一。</span></td></tr>
+<tr><th scope="row">eframeの既定構成</th><td><strong>退役した試験経路</strong><span>OpenGLの混入やCAD描画境界の逸脱を避ける。</span></td></tr>
+<tr><th scope="row">画面キャプチャ型PDF</th><td><strong>正式出力経路として不採用</strong><span>モデル・紙面縮尺、ベクター精度、フォントの品質を保つ。</span></td></tr>
+<tr><th scope="row">単調連番ID方式</th><td><strong>旧設計を退役</strong><span>永続的な128bitの意味論的IDと厳密な履歴再生を採用。</span></td></tr>
+<tr><th scope="row">表示順・最初の一致・最近傍参照</th><td><strong>禁止</strong><span>対象を誤認して建築の意味が変わることを防ぐ。</span></td></tr>
+<tr><th scope="row">生成・描画結果からの無断変更</th><td><strong>禁止</strong><span>設計意図と計算・表現の責任を分ける。</span></td></tr>
+<tr><th scope="row">図面ごとに建築を別計算</th><td><strong>原則排除</strong><span>3Dと立面で梁や柱の位置・実寸が異なる問題を防ぐ。</span></td></tr>
+<tr><th scope="row">暗黙的な候補・規格値の補完</th><td><strong>禁止</strong><span>未確定情報を完成した建築に見せない。</span></td></tr>
+<tr><th scope="row">室形状からの暗黙屋根範囲</th><td><strong>新設経路から退役</strong><span>独立した屋根意図・軒基準を持たせる。</span></td></tr>
+<tr><th scope="row">部位専用の巨大Operator</th><td><strong>Rule Firstの方針に反する</strong><span>構法を記述可能な基本演算に分け、複数部位で再利用する。</span></td></tr>
+<tr><th scope="row">作品固有の固定座標・IDによる分岐</th><td><strong>禁止</strong><span>別の住宅でも同じ操作で構築できる製品にする。</span></td></tr>
+<tr><th scope="row">万能フレームワークの先行開発</th><td><strong>不採用</strong><span>実在建築の必要な縦断経路を先に成立させる。</span></td></tr>
+<tr><th scope="row">全出力を強制3Dメッシュ経由</th><td><strong>不採用</strong><span>平面図・数量は建築の意味や目的固有の情報を直接利用できる。</span></td></tr></tbody></table><p class="spec-back"><a href="#spec">諸元の目次へ戻る</a></p></div><div class="spec-block" id="spec-open">
+      <h3>未決定の技術・提供条件</h3><p class="spec-intro">検討対象であることと、採用済み・永久不採用であることを区別します。</p>
+      <table class="decision-table" aria-label="未決定の技術・提供条件">
+      <colgroup><col class="item-col"><col></colgroup>
+      <thead><tr><th scope="col">項目</th><th scope="col">採用方式・選択理由</th></tr></thead>
+      <tbody><tr><th scope="row">最終ファイル形式・ID表現</th><td><strong>未決定</strong><span>開発版のJSONやUUIDを恒久互換契約として宣言しない。</span></td></tr>
+<tr><th scope="row">IFC・DWG・DXF入出力</th><td><strong>最終仕様は未確認</strong><span>交換形式ごとの対応範囲や採否を根拠なく断定しない。</span></td></tr>
+<tr><th scope="row">B-rep / CSG / NURBS・外部幾何カーネル</th><td><strong>最終選択は未確認</strong><span>現行の専用演算と将来の一般形状対応を分ける。</span></td></tr>
+<tr><th scope="row">共同編集・競合解決</th><td><strong>未決定</strong><span>実際の複数利用者の要求に応じて検討する。</span></td></tr>
+<tr><th scope="row">外部実行の権限・プラグイン</th><td><strong>未決定</strong><span>安全性、信頼境界、配布・実行契約を確定してから導入。</span></td></tr>
+<tr><th scope="row">正式な対応OS・Web版</th><td><strong>未決定</strong><span>ネイティブ実行を基本とし、対応範囲は検証後に明示する。</span></td></tr>
+<tr><th scope="row">ソース公開・利用ライセンス</th><td><strong>本体は現在非公開</strong><span>将来の公開範囲と提供条件は別途検討する。</span></td></tr>
+<tr><th scope="row">後方互換性</th><td><strong>正式ローンチ前は非保証</strong><span>現行データの意味論的な正確性、保存・再開、意図しないデータ破壊の防止は重視する。</span></td></tr></tbody></table><p class="spec-back"><a href="#spec">諸元の目次へ戻る</a></p></div>
+          <div class="spec-block" id="spec-history">
+            <h3>設計判断の変遷</h3><p class="spec-intro">旧039からPtahへ。現行の設計方針が形成された過程です。</p>
+            <ol class="history-list"><li><time>2026年 春〜夏</time><div><h4>旧039の研究</h4><p>CADの座標・スナップ・空間境界・図面生成を試行。表示オブジェクトを設計上の存在そのものと扱うと、編集・同期・参照の問題が生じることを学ぶ。</p></div></li><li><time>2026年 7月</time><div><h4>描画の責任分離</h4><p>egui PainterによるCAD描画から、Velloの2Dベクター描画とwgpuのGPU基盤へ。GUIとCAD描画を分離。</p></div></li><li><time>2026年 8月</time><div><h4>意味論的な履歴と出版</h4><p>空間や境界を意味のある識別子で保持する方式を検討。描画状態だけではない履歴、画面ではなく紙面空間からのベクターPDFを選択。</p></div></li><li><time>2026年 9月19日</time><div><h4>第二世代039bdmの基本方針を確立</h4><p>旧039の検証済みの知識を継承し、旧構造の全面移植をやめる。Semantic Kernel、設計正本と導出結果、永続ID、明示的な変更契約、ヘッドレスコアを正式採択。</p></div></li><li><time>2026年 10月2〜9日</time><div><h4>空間・仕様・構造の基礎</h4><p>空間同士の明示的な優先関係、代償リビジョンによるUndo/Redo、Specification、直接著述とRule生成の共存、通り芯・柱配置・標高参照の契約を採択。</p></div></li><li><time>2026年 10月27〜29日</time><div><h4>木造構法の意味論</h4><p>複数棟、階、吹抜、床成立要求と床組、梁の支持を分離。根太床組を実例としてRule Studio Firstの建築DSLを採択。</p></div></li><li><time>2026年 11月18〜26日</time><div><h4>接合・図面の独立した意味</h4><p>接合意図、加工方法、実寸形状を分離。Ptah Standard、縮尺依存の図面表現、Draftと正式発行、図面と紙面の分離を採択。積算では設計数量と調達数量を区別する方針。</p></div></li><li><time>2026年 11月27日〜12月初旬</time><div><h4>共通の建築実体へ</h4><p>3Dと立面が別々に梁を算定するなどの不整合を是正するため、共有建築評価を推進。加工前素材・加工・評価済み実体を区別し、用途別表現と精密ベクター出力を目指す。</p></div></li><li><time>2026年 12月10〜20日</time><div><h4>製品操作とRule First</h4><p>開発を一レーンに統合。新しいキャンバス、Rule Studio、図面への通常操作を重視。白紙から増沢邸を構築し、別住宅でも同じ機能を再利用する検収を進める。</p></div></li><li><time>2026年 12月21〜25日</time><div><h4>変更伝播・実物への接続</h4><p>支持・開口・屋根・図面を共有評価に接続する試験を拡張。通り芯の変更、転記の再取得、壁の再接続、数量差分、図面PDF、保存再開を実測。開発評価版の配布も継続。</p></div></li></ol>
+            <p class="spec-back"><a href="#spec">諸元の目次へ戻る</a></p>
+          </div>
+          <div class="spec-block" id="spec-evidence">
+            <h3>実モデルでの変更実証</h3>
+            <p class="spec-intro">増沢邸の検討用コピーで、建物東側の通り芯を910mm移動し、設計・構法・図面・数量への変更を確認した例です（2026年12月24〜25日、内部検証記録）。</p>
+            <div class="evidence-flow"><div><span>変更前</span><b>5,460<small> mm</small></b></div><div class="evidence-arrow">＋910 mm <span aria-hidden="true">→</span></div><div><span>変更後</span><b>6,370<small> mm</small></b></div></div>
+            <table class="numbers-table" aria-label="通り芯変更の実測結果"><thead><tr><th scope="col">項目</th><th scope="col">変更前</th><th scope="col">変更後</th></tr></thead><tbody><tr><th scope="row">通り芯X4</th><td>5,460 mm</td><td>6,370 mm</td></tr><tr><th scope="row">1階床面積</th><td>29.8116 m²</td><td>34.7802 m²</td></tr><tr><th scope="row">2階正味床面積</th><td>19.8744 m²</td><td>24.8430 m²</td></tr><tr><th scope="row">吹抜面積</th><td>9.9372 m²</td><td>9.9372 m²</td></tr><tr><th scope="row">厨房間口</th><td>1,820 mm</td><td>2,730 mm</td></tr><tr><th scope="row">床板面積の合計</th><td>49.686 m²</td><td>59.6232 m²</td></tr><tr><th scope="row">垂木本数</th><td>32本</td><td>38本</td></tr></tbody></table>
+            <div class="evidence-notes"><p><strong>自動追従：</strong>対象の柱と、柱を参照する梁。</p><p><strong>確認・再取得：</strong>床、屋根、空間、土台の転記範囲を選択して更新。壁の支持不一致は診断後に明示的に再接続。</p><p><strong>確認した結果：</strong>変更後の図面11件のPDF出力、数量差分、Undo/Redo、保存再開。全係属要素が無条件に自動追従したという証明ではありません。</p></div>
+            <p class="spec-back"><a href="#spec">諸元の目次へ戻る</a></p>
+          </div>
+          <div class="spec-block" id="spec-progress">
+            <h3>現在の実装・検証状況</h3>
+            <p class="spec-intro">2026年12月25日付の内部開発記録を基に整理。方針として採用済みでも、全ケースでの実装完了を意味しません。</p>
+            <table class="decision-table" aria-label="現在の実装・検証状況"><colgroup><col class="item-col"><col></colgroup><thead><tr><th scope="col">領域</th><th scope="col">状況・検証範囲</th></tr></thead><tbody><tr><th scope="row">設計入力・永続化</th><td><strong class="progress-label">内部検証</strong><span>棟、階、標高、通り芯、室、床範囲、柱・梁・開口等の入力、Undo/Redo、保存・再開を実物・別住宅で検証。</span></td></tr><tr><th scope="row">仕様・Method・Rule</th><td><strong class="progress-label">内部検証／開発中</strong><span>床、土台、垂木、壁・天井下地などで共通Operatorの再利用を検証。部位固有の処理や候補境界には残件がある。</span></td></tr><tr><th scope="row">建築の実体と評価</th><td><strong class="progress-label">内部検証／開発中</strong><span>梁・柱・床・屋根・開口などの共有結果と出力への接続を拡張。外壁・天井など非正準の候補範囲を含む。</span></td></tr><tr><th scope="row">3D・図面</th><td><strong class="progress-label">内部検証／開発中</strong><span>通常UIから図面を生成してPDFにする検証あり。すべての図面・建築条件、正式発行管理の完成を保証しない。</span></td></tr><tr><th scope="row">パラメトリック変更</th><td><strong class="progress-label">内部検証／開発中</strong><span>通り芯の移動、仕様変更、明示再取得、壁の再接続、数量・図面を実住宅で確認。完全自動連動ではない。</span></td></tr><tr><th scope="row">数量・仕様書</th><td><strong class="progress-label">一部内部検証</strong><span>面積・本数・長さ・体積等の導出と一部の仕様書出力を試験。調達数量・見積全体は今後の課題。</span></td></tr><tr><th scope="row">見積・構造計算・法規・省エネ</th><td><strong class="progress-label">開発目標</strong><span>評価・提案を設計に戻す構想。実務上の適合や安全性の保証はない。</span></td></tr><tr><th scope="row">AI・CLI・MCP・外部プラグイン</th><td><strong class="progress-label">構想／未公開</strong><span>コアのヘッドレス性は採用済み。一般向けの操作API、プラグイン、拡張市場は未提供。</span></td></tr><tr><th scope="row">配布・更新</th><td><strong class="progress-label">開発評価版</strong><span>2026年12月25日付の開発記録にBuild 20の配布経路を確認。正式一般公開前。最新の統合実機検収・独立レビューには残件あり。</span></td></tr></tbody></table>
+            <p class="sub spec-final-note">開発中のため、現時点では一般実務での利用適合性、各種法令への適合、安全性、すべてのモデル条件での動作を保証していません。</p>
+            <p class="spec-back"><a href="#top">ページ上部へ戻る</a></p>
+          </div>
         </section>
         <footer>
           <div class="visit-counter" id="visit-counter" aria-label="公開開始後の推定アクセス数">
